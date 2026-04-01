@@ -1,0 +1,20 @@
+# Species Profile: Zimmerman’s Poison Frog (Ranitomeya variabilis)
+
+## Identification and Diagnosis
+Distinguished by a single black dot on the snout (vs. two in R. imitator) and a yellow dorsal midline that only extends to the anterior half of the back. Skin texture is smooth ("Lisa").
+
+## Biochemical and Toxicological Data
+Toxicity Source: Sequesters lipophilic alkaloids (batrachotoxins) exogenously from a diet of formicine ants and mites. 
+Captive Note: Captive-bred individuals are non-toxic due to the absence of alkaloid-rich prey.
+
+## Reproductive Logic
+Parental Care: Uniparental male care. Males transport individual tadpoles to bromeliad phytotelmata.
+Tadpole Biology: Tadpoles are cannibalistic; males utilize "indirect care" by spacing offspring across multiple water sources to ensure survival.
+
+## Microclimate & Husbandry
+Ferguson Zone: Zone 1. 
+UVI Range: 0.0–0.7. 
+Habitat: High-humidity (80%+) rainforest understory.
+
+## Taxonomic History
+Formerly lumped with R. ventrimaculata; officially separated and redefined in 2011. Included in the "variabilis species group."

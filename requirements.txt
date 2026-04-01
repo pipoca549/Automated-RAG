@@ -1,0 +1,9 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+python-dotenv
+google-generativeai
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma

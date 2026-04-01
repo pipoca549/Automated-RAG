@@ -1,0 +1,16 @@
+# Species Profile: King Cobra (Ophiophagus hannah species complex)
+
+## Taxonomic Diagnosis
+Maxillary bone extends forward beyond palatine; venom fangs short, followed by three short teeth; head barely distinct from neck; nostril large, between two nasal scales; loreal scale absent; scales smooth, in 15 longitudinal rows at midbody; subcaudal scales partially single, partially divided; hemipenes very elongate, forked for most of their length; hypapophyses present on posterior vertebrae (Leviton et al. 2014).
+
+## 2024 Taxonomic Revision
+Formerly considered a monotypic species, Ophiophagus hannah was split in 2024 into four distinct species: O. hannah (Northern), O. bungarus (Sunda), O. kaalinga (Western Ghats), and O. salvatana (Luzon). They are more closely related to Mambas (Dendroaspis) than to "True" Cobras (Naja).
+
+## Biochemical and Toxicological Data
+Venom Composition: Dominated by post-synaptic neurotoxins (3FTxs) and L-amino acid oxidase. Unlike many elapids, it lacks significant phospholipase A2 (PLA2) in some lineages.
+Toxicity: Murine LD50 is estimated at 1.28 mg/kg (IV). A single envenomation can yield up to 1000mg of dry venom.
+
+## Microclimate & Husbandry
+Ferguson Zone: Zone 2 (Partial sun).
+UVI Requirements: Basking UVI of 1.1–3.0; background UVI of 0.7–1.0. 
+Habitat: Requires high humidity (80%+) and is a "trophic specialist," primarily preying on other snakes (Ophiophagy).

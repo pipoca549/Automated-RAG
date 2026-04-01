@@ -1,0 +1,16 @@
+# Species Profile: San Cristóbal Giant Tortoise (Chelonoidis chathamensis)
+
+## Historical Taxonomic Diagnosis
+No nuchal; gulars paired; fourth cervical vertebra biconvex; carapace depressed, front elevated in male; height at nuchal notch less than 41% of straight length. Pectoral plates much reduced, not meeting on mid-line; jaws and throat of female black (Van Denburgh 1907).
+
+## 2022-2026 Taxonomic Revision
+CRITICAL UPDATE: Recent DNA re-sequencing (2022) indicates the extant population on San Cristóbal is genetically distinct from the 1906 holotype of C. chathamensis. The name C. chathamensis is now technically assigned to an extinct lineage, while the living ~8,000 individuals represent a new, formally undescribed species.
+
+## Biochemical and Health Markers
+Hematology: PCV 20-21%; WBC 3.0-18.5 x 10³/µL. 
+Biochemistry: Calcium (6.8-20.1 mg/dL) and Phosphorus (2.7-5.8 mg/dL) are key indicators of vitellogenesis in females. Sodium levels are lower in adult males compared to juveniles.
+
+## Microclimate & Husbandry
+Ferguson Zone: Zone 3. 
+UVI Gradient: 1.0–2.6 (ambient) up to 7.4 (basking peak).
+Temperature: Basking 35-38°C; Ambient 25-30°C. Requires 75% average humidity.

@@ -1,0 +1,20 @@
+# Species Profile: Bearded Dragon (Pogona barbata / Pogona vitticeps)
+
+## Taxonomic Diagnosis
+Moderately large to very large, stout, more or less depressed agamid lizards with rows and zones of spines on head and body, including a transverse series of spines on occiput. Further distinguishable from Amphibolurus (sensu stricto) by pores located in notch at rear of enlarged femoral and pre-anal scales, and from other Amphibolurus (sensu lato) by alignment of pre-anal pores backwards towards midline (STORR 1982).
+
+## Granular Identification Metrics
+Dentition and Morphometrics: Members of the genus Pogona possess both pleurodont (teeth attached to the side of the jaw) and acrodont (teeth fused to the top of the jaw bone) teeth in the front and back of the jaw. They have a highly reduced vomer bone in the skull. 
+Tail Allometry: In Pogona barbata, hatchlings exhibit positive allometry where the relative length of the tail increases until sexual maturity. Upon reaching maturity and transitioning to an omnivorous diet, the relative tail length decreases via negative allometry.
+
+## Precise Microclimate & Husbandry Data
+UV Index and Ferguson Zones: Originating from the arid outback of Australia, bearded dragons are classified as open sun baskers. They naturally expose themselves to a UV Index (UVI) of 2.9 to 7.4 during the day. This places them firmly in the upper end of Ferguson Zone 3, with some behaviors edging into Ferguson Zone 4. 
+Enclosure Parameters: For captive environments, lighting should be calibrated to provide a UVI of 4.0 to 6.0 at the primary basking site. Photoperiods should mimic the Australian outback: a summer schedule of 14 hours ON / 10 hours OFF, and a winter schedule of 10–12 hours ON.
+
+## Biochemical and Toxicological Data
+Vestigial Venom Glands: In 2005, toxicological research by Dr. Bryan Fry revealed that bearded dragons possess vestigial venom glands on both the upper and lower jaws. While entirely harmless to humans, the secretion contains specific proteins like CRISP toxins and kallikrein-type toxins, proving an evolutionary link to monitor lizards and snakes.
+Emerging Pathogens: In late 2023, research identified a novel bacterial pathogen named Mycoplasma pogonae causing severe respiratory distress and sudden mortality in captive research colonies of Pogona vitticeps, triggering histiocytic and lymphocytic pneumonia.
+
+## Recent Taxonomic Changes
+Taxonomic History: The first member of the genus was identified in 1829 by Georges Cuvier as Agama barbata. They were later lumped into the genus Amphibolurus. In 1982, scientist G.M. Storr officially separated them into the distinct genus Pogona. 
+Synonym Updates: In 2021, the historical name Stellio discosomus (from 1807) was ruled a senior synonym of Agama barbata but was declared a nomen oblitum (forgotten name) to protect the validity of the current name, Pogona barbata. Currently, some taxonomists debate whether the Western subspecies Pogona minor mitchelli should be elevated to its own distinct species.

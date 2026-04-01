@@ -1,0 +1,19 @@
+# Species Profile: Mexican Axolotl (Ambystoma mexicanum)
+
+## Taxonomic Diagnosis and Morphology
+Status: Obligate neotenic/paedomorphic salamander. 
+Physical Markers: Possesses three pairs of external, feathery gills (ramified) that persist through adulthood. Wide head with a lack of eyelids. Four digits on prothoracic limbs and five digits on pelvic limbs.
+Pigmentation: Wild-type coloration is driven by melanophores (black/brown), xanthophores (yellow), and iridophores (iridescent).
+
+## Regenerative & Genomic Data
+Genomic Scale: Possesses a highly expansive genome of approximately 32 Gb.
+Regeneration: Exhibits the ability to regenerate entire limbs, tail, heart, and portions of the central nervous system through the formation of a progenitor-cell mass known as a blastema.
+
+## Microclimate & Husbandry
+Ferguson Zone: Zone 1 (Aquatic/Shade).
+Thermal Requirements: Strictly stenothermic cold-water species. Optimal temperature range 14°C–18°C (57°F–64°F). 
+Habitat: Endemic exclusively to the high-altitude lacustrine system of Lake Xochimilco, Mexico. Requires high oxygenation and low water flow.
+
+## Conservation & Taxonomy
+Status: IUCN Critically Endangered. 
+Taxonomic Note: Often confused with Ambystoma velasci; however, A. mexicanum is distinguished by its strictly aquatic life cycle and specific mitochondrial DNA haplotypes.

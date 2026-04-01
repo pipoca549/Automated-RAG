@@ -1,0 +1,21 @@
+# API Keys and Secrets
+.env
+
+# Database (Local Vector Store)
+chroma_db/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDE Settings
+.idea/
+.vscode/
+
+# System Files
+.DS_Store
